@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "Yaşamaya Dair",
+    "content": "Yaşamayı ciddiye alacaksın, bir sincap gibi mesela.",
+    "type": "Serbest",
+    "author": "Nazım Hikmet"
+  },
+  {
+    "id": 2,
+    "title": "Anlatamıyorum",
+    "content": "Ağlasam sesimi duyar mısınız mısralarımda?",
+    "type": "Lirik",
+    "author": "Orhan Veli"
+  },
+  {
+    "id": 3,
+    "title": "Üvercinka",
+    "content": "Aşkın ve özlemin işlendiği şiirlerden biridir.",
+    "type": "Lirik",
+    "author": "Cemal Süreya"
+  },
+  {
+    "id": 4,
+    "title": "Göğe Bakma Durağı",
+    "content": "İkimiz birden sevinebiliriz göğe bakalım.",
+    "type": "Serbest",
+    "author": "Turgut Uyar"
+  },
+  {
+    "id": 5,
+    "title": "Masa da Masaymış Ha",
+    "content": "Bir adam masaya anahtarlarını koydu.",
+    "type": "Serbest",
+    "author": "Edip Cansever"
+  },
+  {
+    "id": 6,
+    "title": "Ben Sana Mecburum",
+    "content": "Ben sana mecburum bilemezsin.",
+    "type": "Lirik",
+    "author": "Attila İlhan"
+  },
+  {
+    "id": 7,
+    "title": "Hasretinden Prangalar Eskittim",
+    "content": "Hasretinden prangalar eskittim.",
+    "type": "Serbest",
+    "author": "Ahmed Arif"
+  },
+  {
+    "id": 8,
+    "title": "Lavinya",
+    "content": "Sana gitme demeyeceğim.",
+    "type": "Lirik",
+    "author": "Özdemir Asaf"
+  },
+  {
+    "id": 9,
+    "title": "Otuz Beş Yaş",
+    "content": "Yaş otuz beş yolun yarısı eder.",
+    "type": "Klasik",
+    "author": "Cahit Sıtkı Tarancı"
+  },
+  {
+    "id": 10,
+    "title": "Sessiz Gemi",
+    "content": "Artık demir almak günü gelmişse zamandan.",
+    "type": "Klasik",
+    "author": "Yahya Kemal"
+  }
+]

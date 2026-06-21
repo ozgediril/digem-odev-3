@@ -1,0 +1,61 @@
+[
+  {
+    "id": 1,
+    "name": "Nazım Hikmet",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Nazim_Hikmet.jpg",
+    "bio": "Türk şiirinin en önemli isimlerinden biridir. Toplumcu gerçekçi şiirin öncülerindendir.",
+    "books": [
+      "Memleketimden İnsan Manzaraları",
+      "Kuvayi Milliye Destanı"
+    ],
+    "poems": [
+      "Yaşamaya Dair",
+      "Saman Sarısı"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Orhan Veli",
+    "book": "Garip"
+  },
+  {
+    "id": 3,
+    "name": "Cemal Süreya",
+    "book": "Üvercinka"
+  },
+  {
+    "id": 4,
+    "name": "Turgut Uyar",
+    "book": "Dünyanın En Güzel Arabistanı"
+  },
+  {
+    "id": 5,
+    "name": "Edip Cansever",
+    "book": "Yerçekimli Karanfil"
+  },
+  {
+    "id": 6,
+    "name": "Attila İlhan",
+    "book": "Sisler Bulvarı"
+  },
+  {
+    "id": 7,
+    "name": "Ahmed Arif",
+    "book": "Hasretinden Prangalar Eskittim"
+  },
+  {
+    "id": 8,
+    "name": "Özdemir Asaf",
+    "book": "Lavinya"
+  },
+  {
+    "id": 9,
+    "name": "Cahit Sıtkı Tarancı",
+    "book": "Otuz Beş Yaş"
+  },
+  {
+    "id": 10,
+    "name": "Yahya Kemal",
+    "book": "Kendi Gök Kubbemiz"
+  }
+]
